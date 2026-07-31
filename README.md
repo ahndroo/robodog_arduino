@@ -1,0 +1,1 @@
+I had a Petoi Bittle laying around but managed to break the Nyboard used to handle all servo, gait, etc controls.  Recreating using an Arduino UNO, PCA9685 pwm driver, and a BerryIMU v3
